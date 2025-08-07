@@ -1,0 +1,15 @@
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-05-16T11:29:03.655Z"}
+{"level":"info","message":"Server running on http://192.168.100.34:5000","timestamp":"2025-05-16T11:32:26.194Z"}
+{"level":"info","message":"Server running on http://192.168.100.34:5000","timestamp":"2025-05-16T11:32:28.219Z"}
+{"level":"info","message":"Server running on http://192.168.100.34:5000","timestamp":"2025-05-16T11:32:38.700Z"}
+{"level":"info","message":"192.168.100.34 - - [16/May/2025:11:34:44 +0000] \"GET /api HTTP/1.1\" 404 142 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36\"","timestamp":"2025-05-16T11:34:44.447Z"}
+{"level":"info","message":"Server running on http://192.168.100.34:5000","timestamp":"2025-05-16T11:38:06.971Z"}
+{"level":"info","message":"Server running on http://192.168.100.34:5000","timestamp":"2025-05-16T11:38:09.104Z"}
+{"level":"info","message":"Server running on http://192.168.100.34:5000","timestamp":"2025-05-16T11:38:38.104Z"}
+{"level":"info","message":"Server running on http://192.168.100.34:5000","timestamp":"2025-05-16T11:39:22.008Z"}
+{"level":"info","message":"Server running on http://192.168.100.34:5000","timestamp":"2025-05-16T11:39:24.648Z"}
+{"level":"info","message":"Server running on http://192.168.100.34:5000","timestamp":"2025-05-16T11:39:31.973Z"}
+{"level":"info","message":"Server running on http://192.168.100.34:5000","timestamp":"2025-05-16T11:39:34.308Z"}
+{"level":"info","message":"Server running on http://192.168.100.34:5000","timestamp":"2025-05-16T11:39:41.118Z"}
+{"level":"info","message":"Server running on http://192.168.100.34:5000","timestamp":"2025-05-16T11:40:05.957Z"}
+{"level":"info","message":"Server running on http://192.168.100.34:5000","timestamp":"2025-05-16T11:40:08.036Z"}
